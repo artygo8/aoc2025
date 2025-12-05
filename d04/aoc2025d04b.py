@@ -23,7 +23,7 @@ def main():
     while 1:
         did_something = False
         for x, y in product(range(width), range(height)):
-            if input_[y][x] == "@" and get_neighbors(x, y).count('@') <= 4:
+            if input_[y][x] == "@" and get_neighbors(x, y).count("@") <= 4:
                 total += 1
                 input_[y][x] = "O"
                 did_something = True

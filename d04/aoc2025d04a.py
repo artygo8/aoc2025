@@ -20,7 +20,7 @@ def main():
         return neighbors
 
     total = sum(
-        input_[y][x] == "@" and get_neighbors(x, y).count('@') <= 4
+        input_[y][x] == "@" and get_neighbors(x, y).count("@") <= 4
         for x, y in product(range(width), range(height))
     )
     print(total)
